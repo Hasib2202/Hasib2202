@@ -38,8 +38,8 @@
 
 | 🎓 Education | 💼 Current Roles | 🏆 Recognition |
 |:---:|:---:|:---:|
-| B.Sc. in CSE, AIUB | Junior SWE @ Wafi Solutions | Dean's List (4× Semesters) |
-| CGPA: **3.91** / 4.00 | Junior SWD @ Gradmate.ai | Academic Scholarship Holder |
+| B.Sc. in CSE, AIUB | SWE @ Wafi Solutions | Dean's List (4× Semesters) |
+| CGPA: **3.91** / 4.00 | SWD @ Gradmate.ai | Academic Scholarship Holder |
 
 </div>
 
